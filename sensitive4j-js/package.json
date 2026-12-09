@@ -1,0 +1,43 @@
+{
+  "name": "@asialjim/sensitive4j",
+  "version": "1.0.0",
+  "description": "渲染 sensitive4j 的敏感数据信封：从 _mask 信封提取展示掩码，回传时原样保留",
+  "type": "module",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./core": "./src/core.js",
+    "./vue": "./src/adapters/vue.js",
+    "./react": "./src/adapters/react.js",
+    "./sensitive.wxs": "./src/adapters/sensitive.wxs",
+    "./dom": "./src/adapters/dom.js",
+    "./template": "./src/adapters/template.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "sensitive",
+    "mask",
+    "privacy",
+    "asialjim"
+  ],
+  "license": "Apache-2.0",
+  "author": "Asial Jim <asialjim@hotmail.com>",
+  "peerDependencies": {
+    "react": ">=17",
+    "vue": ">=2"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  }
+}

@@ -1,0 +1,3 @@
+com.asialjim.sensitive4j.spring.SensitiveAutoConfiguration
+com.asialjim.sensitive4j.spring.SensitiveJacksonAutoConfiguration
+com.asialjim.sensitive4j.spring.SensitiveMybatisAutoConfiguration
